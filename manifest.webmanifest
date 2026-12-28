@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Gina's Paperless Planner 2027",
+  "short_name": "Gina Planner",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf5f3",
+  "theme_color": "#8b5367",
+  "description": "Plan beautifully. Live intentionally.",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
